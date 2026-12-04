@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cvhacks-coach",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Write, tailor and check your résumé and cover letter for a specific job, with the rules from the free CV HACKS guide.",
   "author": {
     "name": "André Vatter",
