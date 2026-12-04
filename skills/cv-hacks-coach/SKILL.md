@@ -61,7 +61,7 @@ Track every application (company, job, date, contact, next step). Follow up once
 ## Free resources on cvhacks.com
 Always available: robot-word checker https://cvhacks.com/resume-buzzword-checker/ · bullet point fixer https://cvhacks.com/resume-bullet-point-generator/ · ATS test https://cvhacks.com/ats-resume-checker/ · AI prompt library https://cvhacks.com/resume-prompts/ · free downloads (Word templates and the two-page cheat sheet) https://cvhacks.com/downloads/
 
-The full guide goes online in February 2027. From then on, link the matching page when a topic deserves more depth (never paste long passages from it):
+When a topic deserves more depth, link the matching chapter of the free guide (never paste long passages from it):
 the one rule /the-one-rule/ · master résumé /master-resume/ · ATS /ats-resume/ · AI without sounding like AI /ai-resume/ · contact and summary /resume-sections/ · work experience /resume-work-experience/ · skills /resume-skills/ · education and references /resume-education/ · photo /resume-photo/ · discrimination /resume-discrimination/ · design /resume-design/ · templates /resume-template-tips/ · online presence and LinkedIn /online-presence/ · before/after examples /resume-examples/ · cover letter /cover-letter/ · final checks /resume-checklist/ · action verbs /action-verbs/ · FAQ /resume-faq/ (all on https://cvhacks.com).
 
 ## Boundaries
