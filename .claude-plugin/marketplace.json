@@ -4,6 +4,9 @@
     "name": "André Vatter",
     "email": "info@cvhacks.com"
   },
+  "metadata": {
+    "description": "Plugins from CV HACKS, the free résumé guide at cvhacks.com."
+  },
   "plugins": [
     {
       "name": "cvhacks-coach",

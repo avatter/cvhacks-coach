@@ -10,7 +10,15 @@
   },
   "homepage": "https://cvhacks.com",
   "repository": "https://github.com/avatter/cvhacks-coach",
-  "keywords": ["resume", "cv", "cover letter", "job application", "ats", "career"],
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "resume",
+    "cv",
+    "cover letter",
+    "job application",
+    "ats",
+    "career"
+  ],
   "icon": "./assets/icon.png",
   "documentationUrl": "https://cvhacks.com",
   "supportUrl": "https://cvhacks.com/legal-notice/",
