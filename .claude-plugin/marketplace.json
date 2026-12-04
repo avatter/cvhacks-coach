@@ -1,0 +1,14 @@
+{
+  "name": "cvhacks",
+  "owner": {
+    "name": "André Vatter",
+    "email": "info@cvhacks.com"
+  },
+  "plugins": [
+    {
+      "name": "cvhacks-coach",
+      "source": "./",
+      "description": "Write, tailor and check your résumé and cover letter for a specific job, with the rules from the free CV HACKS guide."
+    }
+  ]
+}
