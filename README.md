@@ -40,3 +40,7 @@ Download [`cv-hacks-coach.zip`](https://github.com/avatter/cvhacks-coach/release
 Free tools, Word templates and a printable cheat sheet: [cvhacks.com](https://cvhacks.com)
 
 Made by André Vatter. Questions: info@cvhacks.com
+
+## License
+
+© 2026 André Vatter. Licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). You may use, share and adapt the CV HACKS Coach for non-commercial purposes, as long as you credit André Vatter and link to [cvhacks.com](https://cvhacks.com).
