@@ -1,6 +1,6 @@
 # CV HACKS Coach
 
-Write, tailor and check your résumé and cover letter for a specific job, with the rules from the free guide at [cvhacks.com](https://cvhacks.com).
+Write, tailor and check your résumé and cover letter for a specific job, with the rules from the free guide at [cvhacks.com](https://www.cvhacks.com).
 
 Paste a job ad and your résumé, and the coach
 
@@ -37,10 +37,10 @@ Download [`cv-hacks-coach.zip`](https://github.com/avatter/cvhacks-coach/release
 
 ## More
 
-Free tools, Word templates and a printable cheat sheet: [cvhacks.com](https://cvhacks.com)
+Free tools, Word templates and a printable cheat sheet: [cvhacks.com](https://www.cvhacks.com)
 
 Made by André Vatter. Questions: info@cvhacks.com
 
 ## License
 
-© 2026 André Vatter. Licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). You may use, share and adapt the CV HACKS Coach for non-commercial purposes, as long as you credit André Vatter and link to [cvhacks.com](https://cvhacks.com).
+© 2026 André Vatter. Licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). You may use, share and adapt the CV HACKS Coach for non-commercial purposes, as long as you credit André Vatter and link to [cvhacks.com](https://www.cvhacks.com).

@@ -1,14 +1,14 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cvhacks-coach",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Write, tailor and check your résumé and cover letter for a specific job, with the rules from the free CV HACKS guide.",
   "author": {
     "name": "André Vatter",
     "email": "info@cvhacks.com",
-    "url": "https://cvhacks.com"
+    "url": "https://www.cvhacks.com"
   },
-  "homepage": "https://cvhacks.com",
+  "homepage": "https://www.cvhacks.com",
   "repository": "https://github.com/avatter/cvhacks-coach",
   "license": "CC-BY-NC-4.0",
   "keywords": [
@@ -23,7 +23,7 @@
     "com.openai": {
       "interface": {
         "displayName": "CV HACKS Coach",
-        "shortDescription": "Résumés and cover letters that get read",
+        "shortDescription": "Résumés that get read",
         "longDescription": "Paste a job ad and your résumé, and the CV HACKS Coach shows what's missing, rewrites your weakest lines with real results, tailors your résumé to the job and writes a short cover letter that doesn't sound like AI. It never invents facts. Based on the free guide at cvhacks.com.",
         "developerName": "André Vatter",
         "category": "Productivity",
@@ -31,8 +31,8 @@
           "Read",
           "Write"
         ],
-        "websiteURL": "https://cvhacks.com",
-        "privacyPolicyURL": "https://cvhacks.com/privacy/",
+        "websiteURL": "https://www.cvhacks.com",
+        "privacyPolicyURL": "https://www.cvhacks.com/privacy/",
         "defaultPrompt": [
           "Here's a job ad and my résumé. What's missing?",
           "Turn my job duties into strong bullet points.",
