@@ -19,7 +19,7 @@
     "ats",
     "career"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.cvhacks.com",
   "supportUrl": "https://www.cvhacks.com/legal-notice/",
   "privacyPolicyUrl": "https://www.cvhacks.com/privacy/"
